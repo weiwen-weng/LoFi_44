@@ -2,10 +2,12 @@
 
 **When:** 29 Dec 2025  
 **Audience:** LocalFirst Discord (casual meetup)  
-**Deck:** Library → `07-localfirst-talk` → [[wiki:W-TALK01]] … [[wiki:W-TALK10]]  
+**Deck:** Library → `07-localfirst-talk` → [[wiki:W-TALK01]] … [[wiki:W-TALK11]]  
 **Total time:** ~15–20 minutes at normal pace (+ Q&A)
 
 Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is natural with short pauses, one live glance at a ticket/file, and walking the Sync diagram.
+
+**Tone:** peer share — a problem + an experiment — not a product pitch. Soft CTA only in the last ~20 seconds.
 
 ---
 
@@ -16,25 +18,25 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 3. Optional: second pane with one real ticket open (files-on-disk moment for slides 03–04).
 4. Stay on the `gitoza` branch; know where **Sync** is if someone asks.
 
-**Goal:** curiosity + gitoza.com / try-the-app — not a hard close.
+**Goal:** useful ideas for the room; curiosity is enough. One soft pointer to gitoza.com at the end.
 
 ---
 
 ## Opener (~45 sec)
 
 **Say this:**  
-Hi everyone — thanks for having me. I’m Weiwen. Tonight I’m not using PowerPoint. These “slides” *are* Gitoza wiki pages in a real git repo — which is kind of the whole point of the talk. If you’ve never seen the product, you’re watching the product right now.
+Hi everyone — thanks for having me. I’m Weiwen. I’m here to share a problem I hit as a tester, and an experiment I’ve been building. Tonight I’m not using PowerPoint — these “slides” are wiki pages in a real git repo. That’s part of the experiment.
 
 **Click / show:** Stay on `W-TALK01`.
 
-**Don’t say:** Long product roadmap, pricing, “disrupt Jira.”
+**Don’t say:** “I’m introducing my app,” pricing, “disrupt Jira,” or watch-the-product hype.
 
 ---
 
 ## Slide 01 — Hello (~1.5 min) · `W-TALK01`
 
 **Say this:**  
-I’m Weiwen Weng. Originally from China, living and working in Germany for more than twelve years as a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share why I built Gitoza — and why local-first matters for test and task management, not only for notes apps.
+I’m Weiwen Weng. Originally from China, living and working in Germany for more than twelve years as a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share why local-first might matter for test and task management — not only for notes apps — and what I’m trying with Gitoza.
 
 **Click / show:** Next → `W-TALK02`.
 
@@ -58,7 +60,7 @@ MCP is an option, but the setup, authentication, and security overhead can eat a
 ## Slide 03 — What if… (~1.5–2 min) · `W-TALK03`
 
 **Say this:**  
-So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE. That’s why I built Gitoza. And yes — you’re looking at it right now.
+So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE. That question became Gitoza — and yes, you’re looking at those files right now.
 
 **Click / show:** Briefly open a ticket or show Library path on disk if useful; Next → `W-TALK04`.
 
@@ -69,22 +71,22 @@ So I asked: why not manage tickets and test cases as Markdown files? Then we can
 ## Slide 04 — Meet Gitoza (~2 min) · `W-TALK04`
 
 **Say this:**  
-Gitoza is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link. There’s a quick UI to review tickets and tests without fighting a web app.
+What I built is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link. There’s a quick UI to review tickets and tests without fighting a web app.
 
 For search and speed I use SQLite as a cache — but Markdown files are always the source of truth. If you open the repo in an editor, you see the same data. That matters for trust, for AI, and for git history.
 
-**Click / show:** Point at the table on the slide; Next → `W-TALK05`.
+**Click / show:** Point at the table on the slide; keep this slide factual, then Next → `W-TALK05`.
 
-**Don’t say:** Full architecture tour, every sidebar view.
+**Don’t say:** Full architecture tour, every sidebar view, platform marketing.
 
 ---
 
 ## Slide 05 — Built for teams (~2 min) · `W-TALK05`
 
 **Say this:**  
-This is not a todo-list app or a personal task manager. It’s for teams — that’s why Git is involved. Git gives us versioning and a shared history. It is *not* used as magic sync in the Dropbox sense.
+This isn’t meant as a personal todo list. It’s for teams — that’s why Git is involved. Git gives us versioning and a shared history. It is *not* used as magic sync in the Dropbox sense.
 
-The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I’m building an engine and UI that handles potential conflicts so everyone on the team can stay comfortable — without becoming a Git expert.
+The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I’m working on a UI that makes conflict resolution calmer. Honest limit: that conflict UX is still early — it’s not magic yet.
 
 **Click / show:** Next → `W-TALK06` (main visual).
 
@@ -95,9 +97,9 @@ The hard part is human: branch merges and conflicts overwhelm non-technical peop
 ## Slide 06 — Sync workflow (~2–2.5 min) · `W-TALK06`
 
 **Say this:**  
-Here’s the workflow. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them. Then we commit local changes and push.
+Here’s the workflow I’m aiming for. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them. Then we commit local changes and push.
 
-So: Git versions the work; Sync does rebase-then-push; the UI absorbs the scary part. You don’t need to teach every teammate interactive rebase on the command line.
+So: Git versions the work; Sync does rebase-then-push; the UI tries to absorb the scary part — so you don’t need to teach every teammate interactive rebase on the command line.
 
 **Click / show:** Walk the Mermaid top → bottom slowly; optionally point at Sync once; Next → `W-TALK07`.
 
@@ -108,57 +110,59 @@ So: Git versions the work; Sync does rebase-then-push; the UI absorbs the scary 
 ## Slide 07 — Why Markdown wins (~1.5 min) · `W-TALK07`
 
 **Say this:**  
-Advantage one: it’s quick. Like Obsidian, parents, children, releases, and test runs can link in Markdown. Local means no waiting on a heavy SaaS UI. Links stay readable in git diffs too — which is great for review and for AI tools reading the repo.
+What this architecture gives you: it’s quick. Like Obsidian, parents, children, releases, and test runs can link in Markdown. Local means no waiting on a heavy SaaS UI. Links stay readable in git diffs too — which is great for review and for AI tools reading the repo.
 
 **Click / show:** Next → `W-TALK08`.
 
-**Don’t say:** Compare every PKM tool.
+**Don’t say:** “Advantage one of Gitoza”; don’t compare every PKM tool.
 
 ---
 
 ## Slide 08 — AI-native (~1.5–2 min) · `W-TALK08`
 
 **Say this:**  
-Advantage two: AI-friendly. Because everything sits next to the code, you can ask Cursor: is this ticket already implemented? Or: is this wiki page outdated? Agents and humans edit the same files. That closes the gap between “the board says done” and “the repo says done.”
+What worked for me with AI tools: because everything sits next to the code, I can ask Cursor: is this ticket already implemented? Or: is this wiki page outdated? Agents and humans edit the same files. That closes the gap between “the board says done” and “the repo says done.”
 
 **Click / show:** Next → `W-TALK09`.
 
-**Don’t say:** Claim “fully autonomous QA”; don’t oversell agents.
+**Don’t say:** “Advantage two”; claim “fully autonomous QA”; don’t oversell agents.
 
 ---
 
 ## Slide 09 — Data safety / GDPR (~2–2.5 min) · `W-TALK09`
 
 **Say this:**  
-Advantage three: data safety. In Germany and Europe, GDPR and Datenschutz make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive.
+Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and Datenschutz make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive.
 
-As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is acceptable. Their data stays in their repo, under their controls.
+As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their controls.
 
 **Click / show:** Next → `W-TALK10`.
 
-**Don’t say:** Legal advice; don’t claim “GDPR certified.”
+**Don’t say:** “Advantage three”; legal advice; don’t claim “GDPR certified.”
 
 ---
 
-## Slide 10 — Audit + thanks (~2 min) · `W-TALK10`
+## Slide 10 — Audit (~1.5–2 min) · `W-TALK10`
 
 **Say this:**  
-Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. Gitoza leans on rebase so history stays linear in commit history — changes are hard to forge quietly.
+Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
 
-Thanks for listening — if you want to try Gitoza, start at **gitoza.com**. Happy to take questions.
+I’m still early — especially on conflict UX and team workflows. I’d love to hear what would make this useful for you.
 
-**Click / show:** Leave on `W-TALK10`; open chat for Q&A.
+**Click / show:** Next → `W-TALK11`.
 
-**Don’t say:** Long ISO certification claims you can’t back; don’t stack five CTAs.
+**Don’t say:** Long ISO certification claims; don’t add the website here.
 
 ---
 
-## Close (~45 sec)
+## Slide 11 — Thanks (~45–60 sec) · `W-TALK11`
 
 **Say this:**  
-One line to leave you with: tickets, tests, and wiki as Markdown in *your* repo — local-first, AI-friendly, team-ready via Git. Questions?
+Thanks for listening. Questions welcome — what would you challenge in this design? If you want more detail later, gitoza.com — but mostly: I’m here for the discussion.
 
-**CTA (pick one):** gitoza.com  
+**Click / show:** Leave on `W-TALK11`; open chat for Q&A.
+
+**Don’t say:** Stack CTAs or “please try my app” twice.
 
 ---
 
@@ -176,8 +180,8 @@ One line to leave you with: tickets, tests, and wiki as Markdown in *your* repo 
 | 07 Markdown | 1:30 |
 | 08 AI | 1:45 |
 | 09 GDPR | 2:15 |
-| 10 Audit + thanks | 2:00 |
-| Close | 0:45 |
+| 10 Audit | 1:45 |
+| 11 Thanks | 0:45 |
 | **Total** | **~17–20 min** |
 
 If you run long: shorten 02 and 09 first. If you run short: linger on 06 (diagram) and the live ticket glance on 03–04.
@@ -189,3 +193,4 @@ If you run long: shorten 02 and 09 first. If you run short: linger on 06 (diagra
 - “Want me to open a ticket file on disk?”
 - “Curious how Sync differs from plain git push?”
 - “Anyone here fighting Jira/Xray + AI coding workflows?”
+- “What would make Git-backed tickets feel safe for non-devs on your team?”

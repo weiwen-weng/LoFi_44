@@ -8,11 +8,11 @@ tags:
 
 # 09 Data safety (GDPR)
 
-## Good 3 — Your data stays yours
+## Why this shape fits EU teams
 
 - Germany / EU — Datenschutz & GDPR skepticism
 - Companies won’t upload test data to random SaaS
 - Solo founder: Infosec will never approve “my cloud”
-- Desktop + Markdown + customer Git repo = acceptable architecture
+- Desktop + Markdown + *their* Git repo = acceptable architecture
 
-Prev: [[wiki:W-TALK08|08 AI-native]] · Next: [[wiki:W-TALK10|10 Audit + thanks]]
+Prev: [[wiki:W-TALK08|08 AI-native]] · Next: [[wiki:W-TALK10|10 Audit]]

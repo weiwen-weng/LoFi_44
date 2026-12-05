@@ -13,6 +13,6 @@ tags:
 - Living & working in Germany — 12+ years
 - Test automation engineer
 
-## Why I built Gitoza
+## Sharing a problem — and an experiment
 
 Next: [[wiki:W-TALK02|02 The pain]]

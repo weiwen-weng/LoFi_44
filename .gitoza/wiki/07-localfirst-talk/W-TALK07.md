@@ -8,10 +8,11 @@ tags:
 
 # 07 Why Markdown wins
 
+## What this architecture gives you
+
 - Obsidian-style links — parent ↔ child, release, run ↔ case
 - Everything linkable in Markdown syntax
 - Local = instant — no round-trip to a SaaS UI
-
-## Good 1 — It’s quick
+- Diffs stay readable in Git
 
 Prev: [[wiki:W-TALK06|06 Sync workflow]] · Next: [[wiki:W-TALK08|08 AI-native]]
