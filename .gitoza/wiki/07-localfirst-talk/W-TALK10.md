@@ -16,7 +16,7 @@ tags:
 
 ## Still early
 
-- Conflict UI and team workflows are evolving
+- Some team workflows are still evolving
 - Happy to hear what would make this useful for you
 
 Prev: [[wiki:W-TALK09|09 Data safety]] · Next: [[wiki:W-TALK11|11 Thanks]]

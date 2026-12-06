@@ -7,7 +7,9 @@
 
 Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is natural with short pauses, one live glance at a ticket/file, and walking the Sync diagram.
 
-**Tone:** peer share — a problem + an experiment — not a product pitch. Soft CTA only in the last ~20 seconds.
+**Tone:** peer share — a problem + the app you built — not a hard sales pitch. Soft CTA only in the last ~20 seconds.
+
+**Pronunciation tip:** Say **SaaS** as “sass”.
 
 ---
 
@@ -22,25 +24,14 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 
 ---
 
-## Opener (~45 sec)
+## Slide 01 — Hello (~1.5–2 min) · `W-TALK01`
 
 **Say this:**  
-Hi everyone — thanks for having me. I’m Weiwen. I’m here to share a problem I hit as a tester, and an experiment I’ve been building. Tonight I’m not using PowerPoint — these “slides” are wiki pages in a real git repo. That’s part of the experiment.
+Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years as a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management — not only for notes apps.
 
-**Click / show:** Stay on `W-TALK01`.
+**Click / show:** Stay on `W-TALK01`, then Next → `W-TALK02`.
 
-**Don’t say:** “I’m introducing my app,” pricing, “disrupt Jira,” or watch-the-product hype.
-
----
-
-## Slide 01 — Hello (~1.5 min) · `W-TALK01`
-
-**Say this:**  
-I’m Weiwen Weng. Originally from China, living and working in Germany for more than twelve years as a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share why local-first might matter for test and task management — not only for notes apps — and what I’m trying with Gitoza.
-
-**Click / show:** Next → `W-TALK02`.
-
-**Don’t say:** Full CV, employer names, long China/Germany story.
+**Don’t say:** Full CV, employer names, long China/Germany story; pricing; “disrupt Jira.”
 
 ---
 
@@ -60,7 +51,7 @@ MCP is an option, but the setup, authentication, and security overhead can eat a
 ## Slide 03 — What if… (~1.5–2 min) · `W-TALK03`
 
 **Say this:**  
-So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE. That question became Gitoza — and yes, you’re looking at those files right now.
+So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE. That question became Gitoza — and yes, you’re looking at those files right now. This slide is Markdown, rendered in Gitoza as a wiki page.
 
 **Click / show:** Briefly open a ticket or show Library path on disk if useful; Next → `W-TALK04`.
 
@@ -84,9 +75,9 @@ For search and speed I use SQLite as a cache — but Markdown files are always t
 ## Slide 05 — Built for teams (~2 min) · `W-TALK05`
 
 **Say this:**  
-This isn’t meant as a personal todo list. It’s for teams — that’s why Git is involved. Git gives us versioning and a shared history. It is *not* used as magic sync in the Dropbox sense.
+This isn’t meant as a personal todo list. It’s for teams — that’s why Git is involved. Here, Git is used as the sync solution.
 
-The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I’m working on a UI that makes conflict resolution calmer. Honest limit: that conflict UX is still early — it’s not magic yet.
+The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I built a Sync UI that makes this easier. Users just hit Sync, review their changes, and if a conflict appears, they choose keep mine or keep shared. No need to resolve conflicts in an editor.
 
 **Click / show:** Next → `W-TALK06` (main visual).
 
@@ -97,9 +88,9 @@ The hard part is human: branch merges and conflicts overwhelm non-technical peop
 ## Slide 06 — Sync workflow (~2–2.5 min) · `W-TALK06`
 
 **Say this:**  
-Here’s the workflow I’m aiming for. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them. Then we commit local changes and push.
+Here’s the workflow that is already implemented. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them with keep mine or keep shared. Then we commit local changes and push.
 
-So: Git versions the work; Sync does rebase-then-push; the UI tries to absorb the scary part — so you don’t need to teach every teammate interactive rebase on the command line.
+So: Git syncs and versions the work; Sync does rebase-then-push; the UI takes care of the scary part — so you don’t need to teach every teammate interactive rebase on the command line.
 
 **Click / show:** Walk the Mermaid top → bottom slowly; optionally point at Sync once; Next → `W-TALK07`.
 
@@ -132,9 +123,9 @@ What worked for me with AI tools: because everything sits next to the code, I ca
 ## Slide 09 — Data safety / GDPR (~2–2.5 min) · `W-TALK09`
 
 **Say this:**  
-Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and Datenschutz make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive.
+Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data, not only who encrypts it.
 
-As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their controls.
+As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. That is data sovereignty in practice.
 
 **Click / show:** Next → `W-TALK10`.
 
@@ -147,11 +138,11 @@ As a solo developer I have almost no chance to convince Infosec to put valuable 
 **Say this:**  
 Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
 
-I’m still early — especially on conflict UX and team workflows. I’d love to hear what would make this useful for you.
+I’m still early on some team workflows overall. I’d love to hear what would make this useful for you.
 
 **Click / show:** Next → `W-TALK11`.
 
-**Don’t say:** Long ISO certification claims; don’t add the website here.
+**Don’t say:** Long ISO certification claims; don’t add the website here; don’t say conflict UX is unfinished.
 
 ---
 
@@ -170,8 +161,7 @@ Thanks for listening. Questions welcome — what would you challenge in this des
 
 | Slide | Target |
 |-------|--------|
-| Opener | 0:45 |
-| 01 Hello | 1:30 |
+| 01 Hello | 1:45 |
 | 02 Pain | 2:15 |
 | 03 What if | 1:45 |
 | 04 Meet Gitoza | 2:00 |
