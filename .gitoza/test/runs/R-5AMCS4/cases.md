@@ -22,6 +22,13 @@ cases:
   requirement_ids:
   - GITO-BUG001
   picked_at_sha: 0fb05d3d982e4436b260ff5f6627fa8368ef19fb
+  comments:
+  - author: Gitoza Tester
+    text: test run result1
+    timestamp: 2026-12-08T20:44:42.051187+00:00
+  - author: Gitoza Tester
+    text: rest run result 2
+    timestamp: 2026-12-08T20:44:47.102962+00:00
 - file_path: .gitoza/test/cases/handbook.gitoza.test/checkout/hb-checkout-smoke.md
   case_id: hb-checkout-smoke
   title: Checkout smoke test
