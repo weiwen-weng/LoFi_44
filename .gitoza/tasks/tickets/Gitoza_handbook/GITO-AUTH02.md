@@ -1,13 +1,13 @@
 ---
 title: Example bug — session expires on refresh
-priority: high
-reporter: Gitoza Handbook
-status: open
 tags:
 - Handbook
 - Auth
 - Regression
 type: bug
+status: open
+priority: high
+reporter: Gitoza Handbook
 ---
 
 # Example bug — session expires on refresh
