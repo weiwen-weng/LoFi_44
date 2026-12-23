@@ -27,7 +27,7 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 ## Slide 01 — Hello (~1.5–2 min) · `W-TALK01`
 
 **Say this:**  
-Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years as a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management — not only for notes apps.
+Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years. Im a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management.
 
 **Click / show:** Stay on `W-TALK01`, then Next → `W-TALK02`.
 
@@ -40,7 +40,7 @@ Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, 
 **Say this:**  
 As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, lots of status theater. Meanwhile everyone uses AI to write code, but as a tester it’s still painful to manage manual cases in Jira and Xray, then mark them as automated and keep that mapping honest.
 
-MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
+MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
 
 **Click / show:** Next → `W-TALK03`. Pause half a beat after “bottleneck.”
 
@@ -51,9 +51,13 @@ MCP is an option, but the setup, authentication, and security overhead can eat a
 ## Slide 03 — What if… (~1.5–2 min) · `W-TALK03`
 
 **Say this:**  
-So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE. That question became Gitoza — and yes, you’re looking at those files right now. This slide is Markdown, rendered in Gitoza as a wiki page.
+So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE.
 
-**Click / show:** Briefly open a ticket or show Library path on disk if useful; Next → `W-TALK04`.
+Look at this picture. Closed software keeps the data behind a click-and-form UI and a vendor database. The AI agent can only reach it through an MCP bridge — an access hole. When the work is Markdown on disk, the same agent can read and write those files directly.
+
+That question became Gitoza — and yes, you’re looking at those files right now. This slide is Markdown, rendered in Gitoza as a wiki page.
+
+**Click / show:** Walk the diagram left to right. Briefly open a ticket or show Library path on disk if useful; Next → `W-TALK04`.
 
 **Don’t say:** Implementation history / “I spent N years…”
 
