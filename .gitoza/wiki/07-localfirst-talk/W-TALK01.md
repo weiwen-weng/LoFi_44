@@ -1,15 +1,12 @@
 ---
-title: 01 Hello — Weiwen Weng
-status: published
+title: 01 Hello
 tags:
-  - talk
-  - localfirst
+- talk
+- localfirst
+status: published
 ---
 
-# 01 Hello — Weiwen Weng
-
 - Weiwen Weng
-
 - Living & working in Germany — 12+ years
 - Test automation engineer
 
