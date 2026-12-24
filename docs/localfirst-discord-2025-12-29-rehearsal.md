@@ -94,7 +94,7 @@ The hard part is human: branch merges and conflicts overwhelm non-technical peop
 **Say this:**  
 Here’s the workflow that is already implemented. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them with keep mine or keep shared. Then we commit local changes and push.
 
-So: Git syncs and versions the work; Sync does rebase-then-push; the UI takes care of the scary part — so you don’t need to teach every teammate interactive rebase on the command line.
+
 
 **Click / show:** Walk the Mermaid top → bottom slowly; optionally point at Sync once; Next → `W-TALK07`.
 
@@ -127,7 +127,7 @@ What worked for me with AI tools: because everything sits next to the code, I ca
 ## Slide 09 — Data safety / GDPR (~2–2.5 min) · `W-TALK09`
 
 **Say this:**  
-Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data, not only who encrypts it.
+Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data.
 
 As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. That is data sovereignty in practice.
 
@@ -153,7 +153,7 @@ I’m still early on some team workflows overall. I’d love to hear what would 
 ## Slide 11 — Thanks (~45–60 sec) · `W-TALK11`
 
 **Say this:**  
-Thanks for listening. Questions welcome — what would you challenge in this design? If you want more detail later, gitoza.com — but mostly: I’m here for the discussion.
+Thanks for listening. If you want more detail later, gitoza.com — but mostly: I’m here for the discussion.
 
 **Click / show:** Leave on `W-TALK11`; open chat for Q&A.
 
