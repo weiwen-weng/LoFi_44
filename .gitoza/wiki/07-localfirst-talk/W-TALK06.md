@@ -1,9 +1,8 @@
 ---
 title: 06 Sync workflow
-status: published
 tags:
-  - talk
-  - localfirst
+- talk
+status: published
 ---
 
 # 06 Sync workflow
