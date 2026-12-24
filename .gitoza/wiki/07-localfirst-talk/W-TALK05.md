@@ -1,9 +1,8 @@
 ---
 title: 05 Built for teams (not a todo app)
-status: published
 tags:
-  - talk
-  - localfirst
+- talk
+status: published
 ---
 
 # 05 Built for teams (not a todo app)
