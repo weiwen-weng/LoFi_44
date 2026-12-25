@@ -94,8 +94,6 @@ The hard part is human: branch merges and conflicts overwhelm non-technical peop
 **Say this:**  
 Here’s the workflow that is already implemented. We stick to the `gitoza` branch. You hit Sync. Under the hood we rebase onto `origin/gitoza`. If there are conflicts, the conflict UI helps you resolve them with keep mine or keep shared. Then we commit local changes and push.
 
-
-
 **Click / show:** Walk the Mermaid top → bottom slowly; optionally point at Sync once; Next → `W-TALK07`.
 
 **Don’t say:** Rebase vs merge holy war; don’t live-demo a broken conflict unless rehearsed.
@@ -129,7 +127,7 @@ What worked for me with AI tools: because everything sits next to the code, I ca
 **Say this:**  
 Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data.
 
-As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that lightly. But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. That is data sovereignty in practice.
+As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that . But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. That is data sovereignty in practice.
 
 **Click / show:** Next → `W-TALK10`.
 
@@ -142,7 +140,7 @@ As a solo developer I have almost no chance to convince Infosec to put valuable 
 **Say this:**  
 Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
 
-I’m still early on some team workflows overall. I’d love to hear what would make this useful for you.
+I’m still early on some team workflows overall.
 
 **Click / show:** Next → `W-TALK11`.
 
