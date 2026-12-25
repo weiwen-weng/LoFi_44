@@ -1,13 +1,13 @@
 ---
 title: Record Pass and Fail with folder badge rollup
-status: active
-priority: high
-approve_status: approved
 tags:
-  - handbook
-  - test-run
+- handbook
+- test-run
+status: active
+priority: medium
+approve_status: approved
 requirement_ids:
-  - GITO-LINK01
+- GITO-LINK01
 ---
 
 # Record Pass and Fail with folder badge rollup

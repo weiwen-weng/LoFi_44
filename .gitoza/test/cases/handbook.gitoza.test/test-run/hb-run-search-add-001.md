@@ -1,14 +1,14 @@
 ---
 title: Add cases using Filter cases search
-status: active
-priority: medium
-approve_status: approved
 tags:
-  - handbook
-  - test-run
-  - search
+- handbook
+- test-run
+- search
+status: active
+priority: high
+approve_status: approved
 requirement_ids:
-  - GITO-SRCH01
+- GITO-SRCH01
 ---
 
 # Add cases using Filter cases search
