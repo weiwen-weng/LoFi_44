@@ -66,9 +66,9 @@ That question became Gitoza — and yes, you’re looking at those files right n
 ## Slide 04 — Meet Gitoza (~2 min) · `W-TALK04`
 
 **Say this:**  
-What I built is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link. There’s a quick UI to review tickets and tests without fighting a web app.
+What I built is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link. 
 
-For search and speed I use SQLite as a cache — but Markdown files are always the source of truth. If you open the repo in an editor, you see the same data. That matters for trust, for AI, and for git history.
+For search and speed I use SQLite as a cache — but Markdown files are always the source of truth. if you clone the repository in another machine, you will have the identical tickets and test cases
 
 **Click / show:** Point at the table on the slide; keep this slide factual, then Next → `W-TALK05`.
 
@@ -81,7 +81,7 @@ For search and speed I use SQLite as a cache — but Markdown files are always t
 **Say this:**  
 This isn’t meant as a personal todo list. It’s for teams — that’s why Git is involved. Here, Git is used as the sync solution.
 
-The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I built a Sync UI that makes this easier. Users just hit Sync, review their changes, and if a conflict appears, they choose keep mine or keep shared. No need to resolve conflicts in an editor.
+The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I built a UI that makes this easier. Users just hit Sync, review their changes, and if a conflict appears, they choose keep mine or keep shared. No need to resolve conflicts in an editor.
 
 **Click / show:** Next → `W-TALK06` (main visual).
 
@@ -114,7 +114,7 @@ What this architecture gives you: it’s quick. Like Obsidian, parents, children
 ## Slide 08 — AI-native (~1.5–2 min) · `W-TALK08`
 
 **Say this:**  
-What worked for me with AI tools: because everything sits next to the code, I can ask Cursor: is this ticket already implemented? Or: is this wiki page outdated? Agents and humans edit the same files. That closes the gap between “the board says done” and “the repo says done.”
+because everything sits next to the code, I can ask Cursor: is this ticket already implemented? Or: is this wiki page outdated? Agents and humans edit the same files. That closes the gap between “the board says done” and “the repo says done.”
 
 **Click / show:** Next → `W-TALK09`.
 
@@ -140,7 +140,7 @@ As a solo developer I have almost no chance to convince Infosec to put valuable 
 **Say this:**  
 Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
 
-I’m still early on some team workflows overall.
+I’m still early on it in terms of ISO and Audit.
 
 **Click / show:** Next → `W-TALK11`.
 
