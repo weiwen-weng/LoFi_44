@@ -9,7 +9,7 @@ status: published
 
 - Not another personal todo list — built for **teams**
 - Git as the sync layer — **no branch switching**
-- One branch + **rebase** → linear history
+
 - User-facing: one **Sync** button
 - Conflicts: keep mine / keep shared — button click, no editing
 
