@@ -14,9 +14,4 @@ tags:
 - Natural in a Git world — history lives in commits
 - Rebase keeps a linear trail that can’t be quietly forged
 
-## Still early
-
-- Some team workflows are still evolving
-- Happy to hear what would make this useful for you
-
 Prev: [[wiki:W-TALK09|09 Data safety]] · Next: [[wiki:W-TALK11|11 Thanks]]
