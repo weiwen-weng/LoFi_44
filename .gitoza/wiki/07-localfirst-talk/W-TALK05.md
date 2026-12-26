@@ -2,7 +2,7 @@
 title: 05 Built for teams (not a todo app)
 tags:
 - talk
-status: published
+status: draft
 ---
 
 # 05 Built for teams (not a todo app)
