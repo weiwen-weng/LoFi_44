@@ -8,8 +8,7 @@ status: published
 # 05 Built for teams (not a todo app)
 
 - Not another personal todo list — built for **teams**
-- Git as the sync layer — **no branch switching**
-
+- Git as the sync layer 
 - User-facing: one **Sync** button
 - Conflicts: keep mine / keep shared — button click, no editing
 
