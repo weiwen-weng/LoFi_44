@@ -130,9 +130,9 @@ because everything sits next to the code, I can ask Cursor: is this ticket alrea
 ## Slide 09 — Data safety / GDPR (~2–2.5 min) · `W-TALK09`
 
 **Say this:**  
-Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data.
+Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading sensitive test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data.
 
-As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that . But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. That is data sovereignty in practice.
+As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that . But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. 
 
 **Click / show:** Next → `W-TALK10`.
 
@@ -145,7 +145,7 @@ As a solo developer I have almost no chance to convince Infosec to put valuable 
 **Say this:**  
 Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
 
-I’m still early on it in terms of ISO and Audit.
+A light ALM(Application Lifecycle Management), built on this architecture, could be feasible.
 
 **Click / show:** Next → `W-TALK11`.
 
