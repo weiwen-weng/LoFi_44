@@ -18,7 +18,8 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 1. Open this repo in **Gitoza**.
 2. Library → folder **07-localfirst-talk** → **01 Hello — Weiwen Weng** (`W-TALK01`).
 3. Optional: second pane with one real ticket open (files-on-disk moment for slides 03–04).
-4. Stay on the `gitoza` branch; know where **Sync** is if someone asks.
+4. Have the dummy repo with **2,006 cases** already connected, so you can switch to it on slide 04.
+5. Stay on the `gitoza` branch; know where **Sync** is if someone asks.
 
 **Goal:** useful ideas for the room; curiosity is enough. One soft pointer to gitoza.com at the end.
 
@@ -27,7 +28,7 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 ## Slide 01 — Hello (~1.5–2 min) · `W-TALK01`
 
 **Say this:**  
-Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years. Im a test automation engineer. I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management.
+Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years. as a test automation engineer, I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management.
 
 **Click / show:** Stay on `W-TALK01`, then Next → `W-TALK02`.
 
@@ -38,9 +39,9 @@ Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, 
 ## Slide 02 — The pain (~2–2.5 min) · `W-TALK02`
 
 **Say this:**  
-As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, lots of status theater. Meanwhile everyone uses AI to write code, but as a tester it’s still painful to manage manual cases in Jira and Xray, then mark them as automated and keep that mapping honest.
+As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, lots of status theater. Meanwhile everyone uses AI to write code, but as a tester it’s still painful to manage manual cases in Jira and Xray, then mark them as automated and link them with user stories and automated id. keep that mapping and status honest.
 
-MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
+MCP is an option to make ai involved, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
 
 **Click / show:** Next → `W-TALK03`. Pause half a beat after “bottleneck.”
 
@@ -51,11 +52,11 @@ MCP is an option, but the setup, authentication, and security overhead can eat a
 ## Slide 03 — What if… (~1.5–2 min) · `W-TALK03`
 
 **Say this:**  
-So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No copy-paste between a SaaS board and the IDE.
+So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No need anymore to copy-paste between a SaaS board and the IDE.
 
-Look at this picture. Closed software keeps the data behind a click-and-form UI and a vendor database. The AI agent can only reach it through an MCP bridge — an access hole. When the work is Markdown on disk, the same agent can read and write those files directly.
+Look at this picture. Closed software keeps the data behind a click and web UI and a vendor database. The AI agent can only reach it through an MCP bridge — an access hole. When the work is Markdown on disk, the same agent can read and write those files directly and efficiently. you can save a lot of token here compared with MCP.
 
-That question became Gitoza — and yes, you’re looking at those files right now. This slide is Markdown, rendered in Gitoza as a wiki page.
+That question became Gitoza — and yes, you’re looking at those files right now. This slide is Markdown, rendered in Gitoza as a wiki page. we can enter edit mode and switch to markdown, you can see the markdown body of this ticket.
 
 **Click / show:** Walk the diagram left to right. Briefly open a ticket or show Library path on disk if useful; Next → `W-TALK04`.
 
@@ -63,14 +64,18 @@ That question became Gitoza — and yes, you’re looking at those files right n
 
 ---
 
-## Slide 04 — Meet Gitoza (~2 min) · `W-TALK04`
+## Slide 04 — Meet Gitoza (~2.5–3 min) · `W-TALK04`
 
 **Say this:**  
-What I built is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link. 
+What I built is a local-first desktop app — Linux, Mac, and Windows. Think Obsidian-like Markdown rendering, but with dedicated rules: what is a ticket, what is a test, what is a run, and how they link.
 
-For search and speed I use SQLite as a cache — but Markdown files are always the source of truth. if you clone the repository in another machine, you will have the identical tickets and test cases
+For search and speed I use SQLite as a cache. Even with more than two thousand cases, I can still find a ticket quickly.
 
-**Click / show:** Point at the table on the slide; keep this slide factual, then Next → `W-TALK05`.
+Let me show you. I’ll switch to another repo — a dummy test project with 2,006 cases. I’ll search for priority equals high. Four matching cases show up right away. I can click through them, and each case opens immediately.
+
+Markdown files are still the source of truth. If you clone the repository on another machine, you get the same tickets and the same test cases.
+
+**Click / show:** Point at the table on the slide. Switch to the dummy repo, search `priority = high`, then click through the four results. Next → `W-TALK05`.
 
 **Don’t say:** Full architecture tour, every sidebar view, platform marketing.
 
@@ -166,7 +171,7 @@ Thanks for listening. If you want more detail later, gitoza.com — but mostly: 
 | 01 Hello | 1:45 |
 | 02 Pain | 2:15 |
 | 03 What if | 1:45 |
-| 04 Meet Gitoza | 2:00 |
+| 04 Meet Gitoza | 2:45 |
 | 05 Teams / Git | 2:00 |
 | 06 Sync diagram | 2:15 |
 | 07 Markdown | 1:30 |
@@ -176,7 +181,7 @@ Thanks for listening. If you want more detail later, gitoza.com — but mostly: 
 | 11 Thanks | 0:45 |
 | **Total** | **~17–20 min** |
 
-If you run long: shorten 02 and 09 first. If you run short: linger on 06 (diagram) and the live ticket glance on 03–04.
+If you run long: shorten 02 and 09 first. If you run short: linger on 04 (search demo), 06 (diagram), and the live ticket glance on 03.
 
 ---
 
