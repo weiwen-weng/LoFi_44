@@ -84,7 +84,7 @@ Markdown files are still the source of truth. If you clone the repository on ano
 ## Slide 05 — Built for teams (~2 min) · `W-TALK05`
 
 **Say this:**  
-This isn’t meant as a personal todo list. It’s for teams — that’s why Git is involved. Here, Git is used as the sync solution.
+gitoza is not meant to be a personal todo list. It’s for teams — that’s why Git is involved. Here, Git is used as the sync solution.
 
 The hard part is human: branch merges and conflicts overwhelm non-technical people. A lot of teammates find Git intimidating. So I built a UI that makes this easier. Users just hit Sync, review their changes, and if a conflict appears, they choose keep mine or keep shared. No need to resolve conflicts in an editor.
 
