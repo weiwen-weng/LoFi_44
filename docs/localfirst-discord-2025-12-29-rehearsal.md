@@ -39,9 +39,9 @@ Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, 
 ## Slide 02 — The pain (~2–2.5 min) · `W-TALK02`
 
 **Say this:**  
-As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, lots of status theater. Meanwhile everyone uses AI to write code, but as a tester it’s still painful to manage manual cases in Jira and Xray, then mark them as automated and link them with user stories and automated id. keep that mapping and status honest.
+As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, your data is locked in a SaaS cloud, out of reach for your AI tools. Everyone's using AI to write code now, yet testers are still stuck in tools like jira and Xray — writing manual cases, flipping statuses to 'automated', and linking user stories to test IDs, just to keep the mapping honest.
 
-MCP is an option to make ai involved, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
+MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
 
 **Click / show:** Next → `W-TALK03`. Pause half a beat after “bottleneck.”
 
@@ -108,7 +108,8 @@ Here’s the workflow that is already implemented. We stick to the `gitoza` bran
 ## Slide 07 — Why Markdown wins (~1.5 min) · `W-TALK07`
 
 **Say this:**  
-What this architecture gives you: it’s quick. Like Obsidian, parents, children, releases, and test runs can link in Markdown. Local means no waiting on a heavy SaaS UI. Links stay readable in git diffs too — which is great for review and for AI tools reading the repo.
+What this architecture gives you: it’s quick. Like Obsidian, parents, children, releases, and test runs can link in Markdown. Local means no waiting for response from database in cloud.  
+
 
 **Click / show:** Next → `W-TALK08`.
 
