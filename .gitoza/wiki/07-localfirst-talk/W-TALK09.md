@@ -11,8 +11,9 @@ tags:
 ## Why this shape fits EU teams
 
 - Germany / EU — data protection & GDPR skepticism
-- **Data sovereignty** — data stays under *their* control
 - Companies won’t upload test data to random SaaS
+- **Data sovereignty** — who actually owns and controls the data.
+
 - Solo founder: Infosec will never approve “my cloud”
 - Desktop + Markdown + *their* Git repo = acceptable architecture
 
