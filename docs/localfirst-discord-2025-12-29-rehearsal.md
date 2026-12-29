@@ -132,7 +132,7 @@ because everything sits next to the code, I can ask Cursor: is this ticket alrea
 **Say this:**  
 Why does this fit so many EU teams? Because in Germany and across Europe, GDPR and data protection make companies really cautious about sending sensitive test data to another SaaS cloud. Test cases, bug screenshots, customer scenarios — all of that is sensitive. And it comes down to **data sovereignty**: who actually owns and controls the data.
 
-As a solo developer, I have almost zero chance to convince Infosec to trust me with that data in my cloud — an audit would shut that down immediately. But a desktop app where everything stays as Markdown inside *their own* Git repo? That's something teams can actually get approved. Their data stays where it belongs — in their repo, under their control."
+As a solo developer, I have almost zero chance to convince Infosec to trust me with the data in my cloud — an audit would shut that down immediately. But a desktop app where everything stays as Markdown inside *their own* Git repo? That's something teams can actually get approved. Their data stays where it belongs — in their repo, under their control."
 
 **Click / show:** Next → `W-TALK10`.
 
