@@ -9,9 +9,11 @@ tags:
 # 03 What if…
 
 - Tickets & test cases live as Markdown
-- Next to the code — same disk, same repo
 - Cursor / Claude write and link cases for you
-- Manual ↔ automation links stay in one place
+- Next to the code — same disk, same repo
+- no need to copy paste
+
+
 
 ```mermaid
 flowchart LR
