@@ -12,7 +12,7 @@ tags:
 
 - Tickets, wiki, cases, and code share one repo
 - Ask Cursor: “Is this ticket already implemented?”
-- Ask Cursor: “Is this wiki page outdated?”
+- Ask Cursor: “Update the wiki to match the latest code.”
 - Agents and humans edit the same files
 
 Prev: [[wiki:W-TALK07|07 Why Markdown wins]] · Next: [[wiki:W-TALK09|09 Data safety]]

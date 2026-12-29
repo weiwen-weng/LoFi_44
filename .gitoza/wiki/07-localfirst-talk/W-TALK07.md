@@ -10,9 +10,7 @@ tags:
 
 ## What this architecture gives you
 
-- Obsidian-style links — parent ↔ child, release, run ↔ case
-- Everything linkable in Markdown syntax
-- easy to review every changes made by human/AI
-- Diffs stay readable in Git
+1. Speed: Obsidian-style links — parent ↔ child, release, run ↔ case
+2. Control: review every AI change inside a git diff
 
 Prev: [[wiki:W-TALK06|06 Sync workflow]] · Next: [[wiki:W-TALK08|08 AI-native]]

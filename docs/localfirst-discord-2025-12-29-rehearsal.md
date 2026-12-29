@@ -28,7 +28,7 @@ Speak at a comfortable pace. ~15 min is a tight read-through; ~18–20 min is na
 ## Slide 01 — Hello (~1.5–2 min) · `W-TALK01`
 
 **Say this:**  
-Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, living and working in Germany for more than ten years. as a test automation engineer, I’ve spent a lot of that time between code, CI, and the tools teams use to track quality work. Today I want to share Gitoza, the app I built, and why local-first might matter for test and task management.
+Hi everyone — thanks for having me. I'm Weiwen Weng. I'm originally from China, and I've been living and working in Germany for over ten years. As a test automation engineer, I've spent most of that time living between code, CI, and the tools teams use to track quality. Today, I'd like to share **Gitoza** — an app I built — and why I think local-first really matters for test and task management.
 
 **Click / show:** Stay on `W-TALK01`, then Next → `W-TALK02`.
 
@@ -41,7 +41,7 @@ Hi everyone — thanks for having me. I’m Weiwen Weng. Originally from China, 
 **Say this:**  
 As a test automation engineer I hit the same pain a lot of developers share. Test management tools are bloated — heavy UIs, lots of clicks, your data is locked in a SaaS cloud, out of reach for your AI tools. Everyone's using AI to write code now, yet testers are still stuck in tools like jira and Xray — writing manual cases, flipping statuses to 'automated', and linking user stories to test IDs, just to keep the mapping honest.
 
-MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time aligning ticket status so everything stays “actual.”
+MCP is an option, but the setup, authentication, and security overhead can eat a whole week — and for a small team that wants to stay agile, that’s often not worth it. I think, Test and task management becomes the bottleneck: developers and product managers also burn time keeping ticket status actual
 
 **Click / show:** Next → `W-TALK03`. Pause half a beat after “bottleneck.”
 
@@ -52,7 +52,7 @@ MCP is an option, but the setup, authentication, and security overhead can eat a
 ## Slide 03 — What if… (~1.5–2 min) · `W-TALK03`
 
 **Say this:**  
-So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No need anymore to copy-paste between a SaaS board and the IDE.
+So I asked: why not manage tickets and test cases as Markdown files? Then we can use Cursor or Claude to create cases, link manual cases to automation, because tickets, tests, and code all live on the same disk — in the same repo. No need anymore to copy-paste between a web board and the IDE.
 
 Look at this picture. Closed software keeps the data behind a click and web UI and a vendor database. The AI agent can only reach it through an MCP bridge — an access hole. When the work is Markdown on disk, the same agent can read and write those files directly and efficiently. you can save a lot of token here compared with MCP.
 
@@ -108,8 +108,7 @@ Here’s the workflow that is already implemented. We stick to the `gitoza` bran
 ## Slide 07 — Why Markdown wins (~1.5 min) · `W-TALK07`
 
 **Say this:**  
-What this architecture gives you: it’s quick. Like Obsidian, parents, children, releases, and test runs can link in Markdown. Local means no waiting for response from database in cloud.  
-
+First, **speed**. Just like Obsidian, your tickets, tests, and links are plain Markdown — everything is local, so there's zero waiting on a cloud database. Second, **control**: before anything gets pushed to remote, humans can review every AI change right inside a standard Git diff, This is true human-in-the-loop.
 
 **Click / show:** Next → `W-TALK08`.
 
@@ -120,7 +119,7 @@ What this architecture gives you: it’s quick. Like Obsidian, parents, children
 ## Slide 08 — AI-native (~1.5–2 min) · `W-TALK08`
 
 **Say this:**  
-because everything sits next to the code, I can ask Cursor: is this ticket already implemented? Or: is this wiki page outdated? Agents and humans edit the same files. That closes the gap between “the board says done” and “the repo says done.”
+because everything sits next to the code, I can ask Cursor: is this ticket already implemented? Or: Update the wiki to match the latest code. Agents and humans are editing the exact same files — which finally closes the gap between 'the board says done' and 'the repo says done.'"
 
 **Click / show:** Next → `W-TALK09`.
 
@@ -131,9 +130,9 @@ because everything sits next to the code, I can ask Cursor: is this ticket alrea
 ## Slide 09 — Data safety / GDPR (~2–2.5 min) · `W-TALK09`
 
 **Say this:**  
-Why this shape fits a lot of EU teams: in Germany and Europe, GDPR and data protection rules make companies skeptical about uploading sensitive test data to yet another SaaS cloud. Test cases, bugs, screenshots, customer scenarios — that’s sensitive. It’s also about data sovereignty — who owns and controls the data.
+Why does this fit so many EU teams? Because in Germany and across Europe, GDPR and data protection make companies really cautious about sending sensitive test data to another SaaS cloud. Test cases, bug screenshots, customer scenarios — all of that is sensitive. And it comes down to **data sovereignty**: who actually owns and controls the data.
 
-As a solo developer I have almost no chance to convince Infosec to put valuable data in *my* cloud. Audit will never allow that . But a desktop app where Markdown lives in the customer’s own git repo — that architecture is often acceptable. Their data stays in their repo, under their control. 
+As a solo developer, I have almost zero chance to convince Infosec to trust me with that data in my cloud — an audit would shut that down immediately. But a desktop app where everything stays as Markdown inside *their own* Git repo? That's something teams can actually get approved. Their data stays where it belongs — in their repo, under their control."
 
 **Click / show:** Next → `W-TALK10`.
 
@@ -144,9 +143,9 @@ As a solo developer I have almost no chance to convince Infosec to put valuable 
 ## Slide 10 — Audit (~1.5–2 min) · `W-TALK10`
 
 **Say this:**  
-Looking ahead: many companies need ISO-style evidence that test case changes and executions are documented and auditable. That’s natural in a git world. With rebase, history stays linear in commit history — changes are hard to forge quietly.
+Looking ahead, many companies need ISO-style evidence that test changes and executions are documented and auditable. In a Git world, that comes naturally — with linear commit history and protected branches, changes are very hard to alter quietly.
 
-A light ALM(Application Lifecycle Management), built on this architecture, could be feasible.
+Built on this architecture, a lightweight ALM — Application Lifecycle Management — isn't just an idea. It's genuinely feasible.That's actually my next step, and I'm actively working on it.
 
 **Click / show:** Next → `W-TALK11`.
 
@@ -157,7 +156,7 @@ A light ALM(Application Lifecycle Management), built on this architecture, could
 ## Slide 11 — Thanks (~45–60 sec) · `W-TALK11`
 
 **Say this:**  
-Thanks for listening. If you want more detail later, gitoza.com — but mostly: I’m here for the discussion.
+Thanks for listening. For more details later, check out **[gitoza.com](http://gitoza.com)** — but mostly, I'm here for the discussion. Any questions?
 
 **Click / show:** Leave on `W-TALK11`; open chat for Q&A.
 
