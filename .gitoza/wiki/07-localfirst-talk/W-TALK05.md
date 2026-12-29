@@ -9,6 +9,7 @@ status: draft
 
 - Not another personal todo list — built for **teams**
 - Git as the sync layer 
+- the hard part is human
 - User-facing: one **Sync** button
 - Conflicts: keep mine / keep shared — button click, no editing
 

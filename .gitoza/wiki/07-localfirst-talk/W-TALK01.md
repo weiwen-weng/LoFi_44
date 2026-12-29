@@ -9,6 +9,8 @@ status: published
 - Weiwen Weng
 - Living & working in Germany — 12+ years
 - Test automation engineer
+- Gitoza
+- local first matters in test management
 
 ## Sharing a problem — and an experiment
 
