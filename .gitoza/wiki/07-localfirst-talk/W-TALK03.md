@@ -10,7 +10,7 @@ tags:
 
 - Tickets & test cases live as Markdown
 - Cursor / Claude write and link cases for you
-- Next to the code — same disk, same repo
+- tickets, test, code, live on the same disk.
 - no need to copy paste
 
 
